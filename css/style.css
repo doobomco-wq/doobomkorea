@@ -647,3 +647,18 @@ body,.label,.en,svg text{font-variant-numeric:lining-nums;font-feature-settings:
 .dp .uses i{font-style:normal;font-size:12px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);color:var(--ink2);background:var(--wh)}
 .pgrid.c3{grid-template-columns:repeat(3,1fr)}
 @media (max-width:900px){.dprog-list,.pgrid.c3{grid-template-columns:1fr}.dp{padding:26px 24px}}
+
+/* device programs v2 */
+.dprog-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.dprog-l{font-size:15.5px;line-height:1.8;color:var(--ink2);max-width:520px}
+.dprog-l b{color:var(--ink);font-weight:700}
+.dprog-list.g3{grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.dprog-list.g3 .dp{padding:26px 28px;min-height:170px}
+.dp-top{display:flex;justify-content:space-between;align-items:center}
+.dp .bd{font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:#fff;background:var(--mint);padding:4px 11px;border-radius:999px}
+.dprog-list.g3 .dp h3{font-size:21px;margin-top:12px}
+.dp h3 small{font-family:var(--sans,inherit);font-size:13.5px;font-weight:500;color:var(--mintD);margin-left:6px;letter-spacing:0}
+.dprog-list.g3 .dp p{font-size:13.5px;margin-top:8px}
+.dp .tm{margin-top:auto;padding-top:16px;font-family:var(--en);font-size:15px;color:var(--ink3);letter-spacing:.04em}
+@media (max-width:900px){.dprog-list.g3{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.dprog-list.g3{grid-template-columns:1fr}.dprog-list.g3 .dp{min-height:0}}
