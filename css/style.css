@@ -596,3 +596,6 @@ body,.label,.en,svg text{font-variant-numeric:lining-nums;font-feature-settings:
 .mc-card p{font-size:14px;color:var(--ink2);line-height:1.75}
 @media (max-width:900px){.mgrow .shin{grid-template-columns:1fr}.mc-cards{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.mc-cards{grid-template-columns:1fr}.mc-card{padding:26px 24px}}
+
+/* current menu underline stays */
+.gnb li.on a.top::after{width:100%}
