@@ -29,6 +29,18 @@
     v.play().catch(() => {});
   }
 
+
+  /* menu underline follows the section you are reading */
+  const navLis = $$('.gnb > li'), navKey = li => (li.querySelector('a.top')?.textContent || '').trim();
+  const secMap = { 'partner-intro':'PARTNER', concerns:'PARTNER', why:'BRAND', global:'BRAND', finder:'PARTNER', ai:'ACADEMY', story:'BRAND', products:'SOLUTION', devices:'SOLUTION', programs:'SOLUTION', academy:'ACADEMY', cafe:'PARTNER', contact:'' };
+  const allSecs = $$('main section, body > section').filter((s, i, a) => a.indexOf(s) === i && !s.parentElement.closest('section'));
+  const spy = () => {
+    let key = '', last = '';
+    for (const s of allSecs) { if (s.id in secMap) last = secMap[s.id]; if (s.getBoundingClientRect().top < innerHeight * 0.35) key = s.id in secMap ? secMap[s.id] : (s.classList.contains('hero') ? '' : last); else break; }
+    navLis.forEach(li => li.classList.toggle('on', !!key && navKey(li) === key));
+  };
+  addEventListener('scroll', spy, { passive: true }); addEventListener('resize', spy); spy();
+
   /* reveal */
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -6% 0px', threshold: .06 });
   $$('.rv').forEach(el => io.observe(el));
