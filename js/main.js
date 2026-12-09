@@ -67,16 +67,4 @@
   $('#findForm').addEventListener('submit', e => { e.preventDefault(); const q = $('#findQ').value.trim(); show(q); });
   $('#nearBtn').addEventListener('click', () => show('내 주변'));
 
-  /* form → opens a filled-in e-mail to 두봄 */
-  const toast = $('#toast');
-  const say = m => { toast.textContent = m; toast.classList.add('on'); setTimeout(() => toast.classList.remove('on'), 2800); };
-  $('#form').addEventListener('submit', e => {
-    e.preventDefault();
-    const t = $('#form input[name=t]:checked').value, n = $('#f1').value.trim(), p = $('#f2').value.trim(), s = $('#f3').value.trim(), m = $('#f4').value.trim();
-    if (!n || !p) return say('이름과 연락처를 입력해 주세요.');
-    if (!$('#agree').checked) return say('개인정보 수집 · 이용에 동의해 주세요.');
-    const body = `상담 분야: ${t}\n이름: ${n}\n연락처: ${p}\n샵 이름 · 지역: ${s}\n문의 내용: ${m}`;
-    location.href = `mailto:doobom.co@gmail.com?subject=${encodeURIComponent('[홈페이지 상담 신청] ' + t + ' · ' + n)}&body=${encodeURIComponent(body)}`;
-    say('메일 앱에서 보내기를 눌러 주시면 접수됩니다.');
-  });
-})();
+  })();
