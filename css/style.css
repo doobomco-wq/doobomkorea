@@ -749,3 +749,18 @@ body,.label,.en,svg text{font-variant-numeric:lining-nums;font-feature-settings:
 .lg-hq{width:11px;height:11px;background:#C9A86A}
 @media (max-width:900px){.fl-body{max-height:none}.map-legend{justify-content:center;margin:12px auto 0}}
 @media (max-width:600px){.tp-list,.dp-grid{grid-template-columns:1fr}.find-list{padding:24px 20px}}
+
+/* real voices */
+.rvoice{background:var(--sand)}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.vc{position:relative;margin:0;background:var(--wh);border-radius:10px;padding:34px 32px 30px;display:flex;flex-direction:column;min-height:290px;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.vc:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(60,48,30,.35)}
+.vc .q{font-family:var(--en);font-size:72px;line-height:.6;color:var(--mint);height:34px}
+.vc blockquote{margin:14px 0 0;font-family:var(--serif);font-weight:300;font-size:clamp(18px,1.5vw,21px);line-height:1.6;letter-spacing:-.02em;color:var(--ink)}
+.vc blockquote b{font-weight:700}
+.vc figcaption{margin-top:auto;padding-top:24px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:3px}
+.vc figcaption b{font-size:14.5px;font-weight:700}
+.vc figcaption span{font-size:12.5px;color:var(--ink3)}
+.vc .tag{position:absolute;right:26px;top:30px;font-style:normal;font-size:11.5px;padding:5px 12px;border-radius:999px;background:var(--mintS);color:var(--mintD);font-weight:600}
+.vnote{margin-top:22px;font-size:12.5px;color:var(--ink3)}
+@media (max-width:900px){.vgrid{grid-template-columns:1fr}.vc{min-height:0}}
