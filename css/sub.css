@@ -182,3 +182,12 @@
   .prow ol{grid-template-columns:1fr 1fr}
   .gal3{grid-template-columns:1fr 1fr}.gal3 figure:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:3/2}
 }
+
+/* deep card text */
+.bg-deep .card .n{color:var(--mint)}
+.bg-deep .card p{color:#A9DDD6;font-weight:500}
+
+/* why partner */
+#why-partner .lead b{color:var(--ink);font-weight:700}
+.why-cta{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:36px;padding:26px 30px;border-radius:8px;background:var(--iv)}
+.why-cta p{font-size:15px;color:var(--ink2)}

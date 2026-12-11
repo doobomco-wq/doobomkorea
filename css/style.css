@@ -699,3 +699,15 @@ body,.label,.en,svg text{font-variant-numeric:lining-nums;font-feature-settings:
 .pv-body th,.pv-body td{border:1px solid var(--line);padding:12px 16px;text-align:left;line-height:1.7;color:var(--ink2)}
 .pv-body th{background:var(--iv);color:var(--ink);font-weight:600;width:190px}
 .pv-body .pv-note{margin-top:40px;font-size:13.5px;color:var(--ink3)}
+
+/* bgm toggle */
+.bgm{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;height:42px;padding:0 16px 0 14px;border-radius:999px;border:1px solid rgba(31,62,57,.14);background:rgba(251,249,245,.92);backdrop-filter:blur(8px);box-shadow:0 10px 26px -14px rgba(31,62,57,.45);cursor:pointer;font:500 11.5px/1 var(--sans);letter-spacing:.14em;color:var(--ink2);transition:.35s var(--ease)}
+.bgm:hover{transform:translateY(-2px)}
+.bgm b{font-weight:700;color:var(--ink3)}
+.bgm.on b{color:var(--mintD)}
+.bgm .eq{display:flex;align-items:flex-end;gap:2px;height:14px}
+.bgm .eq i{display:block;width:2px;height:4px;border-radius:1px;background:var(--mintD);opacity:.55}
+.bgm.on .eq i{opacity:1;animation:bgmEq 1.1s ease-in-out infinite}
+.bgm.on .eq i:nth-child(2){animation-delay:.25s}.bgm.on .eq i:nth-child(3){animation-delay:.5s}.bgm.on .eq i:nth-child(4){animation-delay:.12s}
+@keyframes bgmEq{0%,100%{height:4px}50%{height:14px}}
+@media (max-width:900px){.bgm{right:12px;bottom:calc(140px + env(safe-area-inset-bottom));height:38px;padding:0 13px 0 12px}.bgm .tx{font-size:10.5px}}
