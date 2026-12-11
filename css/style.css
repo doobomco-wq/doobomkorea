@@ -683,8 +683,6 @@ body,.label,.en,svg text{font-variant-numeric:lining-nums;font-feature-settings:
 .btn-kakao{background:#FEE500;color:#3A1D1D;border:1px solid #FEE500;font-weight:700}
 .ct-go .note{font-size:12.5px;color:var(--ink3);margin-top:18px;line-height:1.7}
 .ct-go .note a{text-decoration:underline}
-/* finder: search hidden until the partner shop list is ready */
-.finder #findForm,.finder #regionChips{display:none}
 /* privacy page */
 .pv-hero .wrap{padding:70px 0 50px}
 .pv-hero h1{margin-top:14px}
@@ -711,3 +709,43 @@ body,.label,.en,svg text{font-variant-numeric:lining-nums;font-feature-settings:
 .bgm.on .eq i:nth-child(2){animation-delay:.25s}.bgm.on .eq i:nth-child(3){animation-delay:.5s}.bgm.on .eq i:nth-child(4){animation-delay:.12s}
 @keyframes bgmEq{0%,100%{height:4px}50%{height:14px}}
 @media (max-width:900px){.bgm{right:12px;bottom:calc(140px + env(safe-area-inset-bottom));height:38px;padding:0 13px 0 12px}.bgm .tx{font-size:10.5px}}
+
+/* finder v2: 총판 large, 전문점 small */
+.find-grid{align-items:start}
+.find-list{border-radius:8px;background:var(--iv);padding:30px 30px 26px;display:flex;flex-direction:column}
+.fl-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.fl-head>b{font-family:var(--serif);font-weight:300;font-size:21px;letter-spacing:-.02em}
+.fl-head>b b{font-weight:700}
+.fl-head span{font-size:12.5px;color:var(--mintD);font-weight:600}
+.fl-body{max-height:470px;overflow:auto;padding:16px 4px 4px 0;scrollbar-width:thin}
+.tp-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tp-card{position:relative;display:block;background:var(--deep);color:#fff;border-radius:8px;padding:18px 18px 16px;transition:transform .35s var(--ease),box-shadow .35s}
+.tp-card:hover{transform:translateY(-2px);box-shadow:0 14px 28px -16px rgba(31,62,57,.6)}
+.tp-card em{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.12em;color:var(--mint)}
+.tp-card b{display:block;font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:-.02em;margin-top:6px;line-height:1.35}
+.tp-card span{display:block;font-size:12.5px;color:rgba(255,255,255,.72);margin-top:4px}
+.tp-card i{position:absolute;right:16px;top:16px;font-style:normal;font-size:11px;color:rgba(255,255,255,.6)}
+.dp-h{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--ink3);margin:22px 0 8px}
+.dp-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.dp-item{display:flex;flex-direction:column;padding:9px 0;border-bottom:1px dashed var(--line)}
+.dp-item b{font-size:13.5px;font-weight:600;color:var(--ink)}
+.dp-item span{font-size:11.5px;color:var(--ink3);margin-top:1px}
+.dp-item:hover b{color:var(--mintD)}
+.tp-card.hl{box-shadow:0 0 0 3px var(--mint)} .dp-item.hl b{color:var(--mintD)} .dp-item.hl{background:var(--mintS)}
+.find-list .none{font-size:14px;color:var(--ink2);line-height:1.75;padding:10px 0}
+.find-list .row{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.find-list .row .btn{height:46px;font-size:14px;padding:0 20px}
+.korea .pin{cursor:pointer;transition:opacity .3s}
+.korea .pin.off{opacity:.12}
+.korea .pin.dp .dot{fill:var(--mint);stroke:#fff;stroke-width:1}
+.korea .pin.tp .dot{fill:var(--deep);stroke:#fff;stroke-width:2}
+.korea .pin.tp .ring{fill:rgba(99,183,174,.28);stroke:var(--mint);stroke-width:1.2}
+.korea .hqg .hq{fill:#C9A86A}.korea .hqg .hq-ring{stroke:#C9A86A}
+.map-legend{display:flex;justify-content:flex-end;gap:18px;max-width:440px;margin:14px 0 0 auto;font-size:12.5px;color:var(--ink2)}
+.map-legend span{display:flex;align-items:center;gap:6px}
+.map-legend i{display:inline-block;border-radius:50%}
+.lg-tp{width:14px;height:14px;background:var(--deep);box-shadow:0 0 0 3px rgba(99,183,174,.4)}
+.lg-dp{width:8px;height:8px;background:var(--mint)}
+.lg-hq{width:11px;height:11px;background:#C9A86A}
+@media (max-width:900px){.fl-body{max-height:none}.map-legend{justify-content:center;margin:12px auto 0}}
+@media (max-width:600px){.tp-list,.dp-grid{grid-template-columns:1fr}.find-list{padding:24px 20px}}
