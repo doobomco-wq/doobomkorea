@@ -191,3 +191,7 @@
 #why-partner .lead b{color:var(--ink);font-weight:700}
 .why-cta{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:36px;padding:26px 30px;border-radius:8px;background:var(--iv)}
 .why-cta p{font-size:15px;color:var(--ink2)}
+
+/* s5 */
+.prow ol.s5{grid-template-columns:repeat(5,1fr)}
+@media (max-width:900px){.prow ol.s5{grid-template-columns:1fr 1fr}}
