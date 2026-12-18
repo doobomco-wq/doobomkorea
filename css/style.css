@@ -814,3 +814,6 @@ body,.label,.en,svg text{font-variant-numeric:lining-nums;font-feature-settings:
 .vshot{position:relative;top:0;display:flex;flex-direction:column}
 .vshot .vbody{flex:1 1 auto;height:auto;min-height:360px}
 }
+
+/* voices caption */
+.vshot .vs .vcap{position:absolute;left:12px;top:12px;background:rgba(31,62,57,.88);color:#fff;font-size:13px;font-weight:700;letter-spacing:-.01em;padding:6px 14px;border-radius:999px}
