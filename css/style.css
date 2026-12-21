@@ -824,3 +824,11 @@ body,.label,.en,svg text{font-variant-numeric:lining-nums;font-feature-settings:
 @media(max-width:600px){.util{gap:12px}.util .lang{height:28px;padding:0 10px;font-size:11px}}
 
 .chfloat .wa i{background:#25D366}
+
+/* lang flags */
+.util .langsw{display:inline-flex;align-items:center;gap:8px}
+.util .langsw a{display:block;line-height:0;border-radius:3px;opacity:.4;transition:opacity .2s,transform .2s}
+.util .langsw a:hover{opacity:.85;transform:translateY(-1px)}
+.util .langsw a.on{opacity:1}
+.util .langsw img{width:24px;height:16px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.14);object-fit:cover;display:block}
+@media(max-width:600px){.util .langsw{gap:6px}.util .langsw img{width:22px;height:15px}}
